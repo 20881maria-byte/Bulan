@@ -1,0 +1,485 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>MARIA PRAMESTI | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Hanken+Grotesk:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&amp;family=JetBrains+Mono:wght@100..900&amp;family=Playfair+Display:wght@100..900&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#ffffff",
+                        "secondary": "#735c00",
+                        "surface-tint": "#46645b",
+                        "tertiary-fixed-dim": "#4edea3",
+                        "surface-bright": "#faf9f4",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#75958a",
+                        "surface-container": "#efeee9",
+                        "outline-variant": "#c1c8c4",
+                        "on-primary-fixed": "#012019",
+                        "on-surface": "#1b1c19",
+                        "on-secondary-fixed": "#241a00",
+                        "inverse-primary": "#adcec1",
+                        "surface": "#faf9f4",
+                        "primary-fixed-dim": "#adcec1",
+                        "tertiary": "#00170c",
+                        "on-tertiary-fixed-variant": "#005236",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#002e1d",
+                        "primary-container": "#0d2c24",
+                        "on-secondary-container": "#745c00",
+                        "secondary-fixed": "#ffe088",
+                        "inverse-on-surface": "#f2f1ec",
+                        "on-primary-fixed-variant": "#2f4c43",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#6ffbbe",
+                        "surface-container-low": "#f5f4ef",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#001610",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#e3e3de",
+                        "secondary-fixed-dim": "#e9c349",
+                        "on-background": "#1b1c19",
+                        "on-tertiary-container": "#00a270",
+                        "background": "#faf9f4",
+                        "inverse-surface": "#30312e",
+                        "outline": "#727975",
+                        "on-surface-variant": "#414845",
+                        "surface-dim": "#dbdad5",
+                        "surface-container-high": "#e9e8e3",
+                        "primary-fixed": "#c8eadd",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-tertiary-fixed": "#002113",
+                        "surface-variant": "#e3e3de",
+                        "secondary-container": "#fed65b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "gutter": "32px",
+                        "margin-edge": "64px",
+                        "section-gap": "160px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["JetBrains Mono"],
+                        "code-sm": ["JetBrains Mono"],
+                        "body-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-xl": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                        "code-sm": ["14px", {"lineHeight": "22px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["20px", {"lineHeight": "32px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "display-lg": ["120px", {"lineHeight": "110px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                        "headline-xl": ["64px", {"lineHeight": "72px", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        .cinematic-reveal {
+            animation: reveal 1.2s cubic-bezier(0.77, 0, 0.175, 1);
+        }
+        @keyframes reveal {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .scroll-snap-x {
+            scroll-snap-type: x mandatory;
+        }
+        .scroll-snap-align {
+            scroll-snap-align: center;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-secondary/30">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md">
+<div class="flex justify-between items-center px-6 md:px-margin-edge py-4 w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-3">
+<img alt="Logo" class="w-10 h-10 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAotmwhlMpR5jErILo0jBc-DwXqp9lyGpqZeQy6PmpD7WgWqmBl460rV6LbCOMTLks1hL1nwOuDjXQCajfH1WzvzI4WaLG_vGPU4ZLKqXuuaCSVCtfmltn6NNO93rQFPEepdidd4ANKEUdD-k182swKDfOQoWLl23LRlzhsxYW0KVBKsBLT8lNAeQsx2fwgnU07VQrjRFlREK9emlgt9I9SzUoUjQUG-YgMSjE4itnPo7H8s9MfhR59">
+<span class="font-display-lg text-body-lg uppercase tracking-tighter text-primary">MARIA PRAMESTI</span>
+</div>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="text-primary font-bold font-label-caps text-label-caps hover:text-secondary transition-colors duration-300" href="#home">HOME</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-secondary transition-colors duration-300" href="#work">WORK</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-secondary transition-colors duration-300" href="#code">CODE</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-secondary transition-colors duration-300" href="#contact">CONTACT</a>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex flex-col items-center justify-end pt-32 pb-24 overflow-hidden px-6 md:px-margin-edge" id="home">
+<div class="absolute inset-0 z-0 opacity-20 pointer-events-none cinematic-reveal">
+
+</div>
+<div class="relative z-10 w-full max-w-container-max flex flex-col md:grid md:grid-cols-12 gap-gutter items-center cinematic-reveal">
+<div class="md:col-span-12 mb-unit">
+<h2 class="font-label-caps text-label-caps text-secondary mb-2 tracking-[0.3em] uppercase cinematic-reveal">HI THERE, I'M MARIA</h2>
+</div>
+<div class="md:col-span-8 md:col-start-1 order-2 md:order-1">
+<h1 class="font-headline-xl text-headline-lg-mobile md:text-display-lg leading-none text-primary uppercase cinematic-reveal" style="animation-delay: 0.2s;">
+                        AKTRIS <br> <span class="text-secondary italic">&amp;</span> DEVELOPER
+                    </h1>
+<p class="mt-gutter max-w-md font-body-lg text-body-lg text-on-surface-variant cinematic-reveal" style="animation-delay: 0.4s;">
+                        Aktris Hollywood • Pelajar SMA • Belajar Web Dev. Menjembatani dunia performa layar lebar dengan presisi sintaks pemrograman.
+                    </p>
+</div>
+<div class="md:col-span-4 order-1 md:order-2 mb-gutter md:mb-0 relative cinematic-reveal" style="animation-delay: 0.3s;">
+<div class="w-full aspect-[3/4] relative overflow-hidden rounded-xl bg-surface-container shadow-2xl">
+<img class="w-full h-full object-cover grayscale-[30%] hover:grayscale-0 transition-all duration-700" data-alt="A cinematic, high-fashion editorial portrait of Maria, a young woman with a sophisticated and intelligent expression. She is posed against a minimalist, high-key studio background with soft architectural shadows. The lighting is dramatic yet flattering, echoing a premium film poster aesthetic. She wears modern, clean-lined professional attire that bridges the gap between creative arts and technical excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATBAPmu1t8PqY97rOezznDxtCqLBurl7dA0f8kZBsDQtVpd9jJTb6VNirLyFn8H-2JN7CqX9ER5TV6Bavn_BitDAr0rWEMX3j1MmSQULGVmZwOvZayNjuBaUZIKjQ_DxEUHrx83DpVYYvGAc5AJhqsWPl3fcf4FE5SNkou4KRf38t0nFCkNmRQwOx1teWjRc21V3Ji9Uw3OufifJbxIoTR3U5uiAaMBoJpIqbHQspUA-fzMPGbXcj9wj88zrAwRIR9gQ">
+<div class="absolute bottom-4 right-4 bg-primary text-on-primary px-4 py-2 font-label-caps text-[10px] uppercase tracking-widest">EST. 2007</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Tentang Saya -->
+<section class="py-section-gap px-6 md:px-margin-edge bg-surface-container-low">
+<div class="max-w-container-max mx-auto grid md:grid-cols-12 gap-gutter cinematic-reveal">
+<div class="md:col-span-4">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary sticky top-32">Identitas <br>Ganda.</h2>
+</div>
+<div class="md:col-span-7 md:col-start-6">
+<div class="space-y-gutter">
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed">
+                            Bagi banyak orang, dunia seni peran dan pengembangan web adalah dua kutub yang berbeda. Namun bagi saya, keduanya adalah tentang menciptakan narasi. Di depan kamera, saya menghidupkan karakter melalui emosi; di depan editor kode, saya membangun pengalaman melalui struktur.
+                        </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Sebagai pelajar SMA yang aktif di industri perfilman internasional, saya belajar bahwa kedisiplinan di set film sangat mirip dengan ketelitian saat melakukan debugging. Visual yang indah memerlukan fondasi teknis yang kokoh—sebuah filosofi yang saya terapkan dalam setiap baris kode yang saya tulis.
+                        </p>
+<div class="pt-unit flex flex-wrap gap-4">
+<span class="px-6 py-3 border border-outline text-primary font-label-caps text-label-caps hover:bg-primary hover:text-on-primary transition-all cursor-default">DRAMA ACADEMY</span>
+<span class="px-6 py-3 border border-outline text-primary font-label-caps text-label-caps hover:bg-primary hover:text-on-primary transition-all cursor-default">WEB DEVELOPMENT</span>
+<span class="px-6 py-3 border border-outline text-primary font-label-caps text-label-caps hover:bg-primary hover:text-on-primary transition-all cursor-default">FILM PRODUCTION</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Gallery -->
+<section class="py-section-gap px-6 md:px-margin-edge" id="work">
+<div class="max-w-container-max mx-auto mb-gutter flex flex-col md:flex-row justify-between items-end gap-gutter cinematic-reveal">
+<div>
+<h2 class="font-headline-xl text-headline-lg-mobile md:text-headline-xl text-primary uppercase">Portfolio</h2>
+<p class="font-label-caps text-label-caps text-secondary mt-2">FILMOGRAPHY &amp; DIGITAL WORKS</p>
+</div>
+<div class="h-px bg-outline-variant flex-grow mx-gutter hidden md:block"></div>
+<div class="flex gap-4">
+<button class="w-12 h-12 rounded-full border border-outline flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter cinematic-reveal">
+<!-- Card 1 -->
+<div class="group relative overflow-hidden bg-surface-container-highest aspect-[2/3] md:mt-24">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A moody, high-contrast cinematic film poster for 'Reality Affodils' featuring abstract, blurred geometric shapes and a central dramatic light source. The color palette uses deep teals and emerald greens with sharp gold highlights, reflecting a sophisticated mystery genre." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBryk6vpIPrLCVcTwpLxkIs5SGpt6YfJrseGuVrCKW_9rsH7wSaOdGH-b0soFA1ZWgcDNi6Od68y-0w6j1ZEGWj4I_I5Y1gVWgYjMRYENnJLBCxyqMV3Xgtq2IRVnxW5HUEEnEvNBJVaGTnuZ2fMWgbYK4sLGU06ocuOEnKu21E7faXJsCcXafbEFX4P4Soqad44EJkL-DDtk8mbJx6VG-lXst4BE1boF2ainh9XDiEav87C9shnt29">
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-gutter text-on-primary">
+<p class="font-label-caps text-[10px] tracking-[0.2em] mb-2">2023 | FEATURE FILM</p>
+<h3 class="font-headline-lg text-headline-lg-mobile">Reality Affodils</h3>
+<p class="font-body-md text-sm mt-4 opacity-80">Lead Actress - International Selection</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative overflow-hidden bg-surface-container-highest aspect-[2/3]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A minimalist and corporate digital product showcase for 'Airma Consultations'. The image features sleek, high-tech devices arranged in a clean, brightly lit workspace with soft shadows. The style is modern, professional, and reflects a high-end software consulting brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXrDwMVFfZyCwC3t26Pvtl-WGQ0Y9XvPYGhMeQXljkfQLI0fAguHtkHNW5Nu7cfh6sMRsUvyWsYdYKlSiglbapI9a1tHhh2vJtbyAKLt4vLfU6a6iE1mw8wN-Bo_U2hl56jMze_7MEvzxrHgtMX4Kd1wI3bg9_FS1Bdh8gtuA6wgbJHxa_9OahtRd1Kx1LcXRs0ulYoEj48LObjkqSimVKWy0mrNSjTwsqDKgSvEbcRhrdWd0X2C0a">
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-gutter text-on-primary">
+<p class="font-label-caps text-[10px] tracking-[0.2em] mb-2">2024 | UI DESIGN</p>
+<h3 class="font-headline-lg text-headline-lg-mobile">Airma Consultations</h3>
+<p class="font-body-md text-sm mt-4 opacity-80">Full-stack Web Application</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative overflow-hidden bg-surface-container-highest aspect-[2/3] md:mt-12">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A vibrant, editorial-style photography piece for 'Tradicional Jardin'. It shows lush, exotic tropical greenery interacting with clean architectural lines under bright, natural sunlight. The composition is artistic and rhythmic, focusing on textures and the intersection of nature and design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA16kzn5TntAzhkbardeKOlm8Lvinu_Aiu_e2J5zDycG1ua83qJx0fDB5On3dnzPY04cqiBhJRVv35uO_9d717_XC7CcnmbA0QxcvD7ypYaCLNXN2yx7vwjPSlNzjbw_8aHebhCRiTYIw5zttt9a5xl6mVHeLRwtJrfyw4MteuKU_olh5od-U7I_yWvyXrAXiOSFJq6pMfOUudu-UKe0IAQxUJk4Q_dyCEXnssWzKh8oEp3mAirbpfR">
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-gutter text-on-primary">
+<p class="font-label-caps text-[10px] tracking-[0.2em] mb-2">2022 | BRANDING</p>
+<h3 class="font-headline-lg text-headline-lg-mobile">Tradicional Jardin</h3>
+<p class="font-body-md text-sm mt-4 opacity-80">Creative Direction &amp; Visual Identity</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Learning Journey Slider -->
+<section class="py-section-gap bg-primary text-on-primary overflow-hidden" id="code">
+<div class="max-w-container-max mx-auto px-6 md:px-margin-edge mb-gutter cinematic-reveal">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase text-tertiary-fixed mb-unit">Learning Journey</h2>
+<p class="font-label-caps text-label-caps text-on-primary-container">CODE AS A CREATIVE CRAFT</p>
+</div>
+<div class="flex overflow-x-auto scroll-snap-x hide-scrollbar gap-gutter px-6 md:px-margin-edge pb-10 cinematic-reveal">
+<!-- Slide 1 -->
+<div class="scroll-snap-align flex-shrink-0 w-[85vw] md:w-[600px]">
+<div class="bg-[#081512] rounded-xl overflow-hidden border border-outline-variant/20 shadow-2xl">
+<div class="bg-primary-container px-6 py-3 flex items-center justify-between border-b border-outline-variant/10">
+<div class="flex gap-2">
+<div class="w-3 h-3 rounded-full bg-error"></div>
+<div class="w-3 h-3 rounded-full bg-secondary"></div>
+<div class="w-3 h-3 rounded-full bg-tertiary-fixed-dim"></div>
+</div>
+<span class="font-code-sm text-code-sm text-on-primary-container">basics.html</span>
+</div>
+<div class="p-8 font-code-sm text-code-sm leading-relaxed">
+<div class="flex gap-4">
+<span class="text-outline/50 select-none">1</span>
+<code class="text-tertiary-fixed-dim"><section></section></code>
+</div>
+<div class="flex gap-4">
+<span class="text-outline/50 select-none">2</span>
+<code class="pl-4 text-on-primary"> <h1 class="">Halo Dunia</h1></code>
+</div>
+<div class="flex gap-4">
+<span class="text-outline/50 select-none">3</span>
+<code class="pl-4 text-on-primary"> <p class="">Belajar HTML itu seru!</p></code>
+</div>
+<div class="flex gap-4">
+<span class="text-outline/50 select-none">4</span>
+<code class="text-tertiary-fixed-dim"></code></div></div></div></div></div></section>
+
+<div class="mt-8 pt-8 border-t border-outline-variant/10">
+<p class="text-secondary uppercase text-[10px] tracking-widest mb-4">Preview</p>
+<div class="bg-surface-bright p-6 rounded-lg text-primary">
+<h4 class="font-headline-lg-mobile mb-2">Halo Dunia</h4>
+<p class="font-body-md">Belajar HTML itu seru!</p>
+</div>
+</div>
+
+
+
+<!-- Slide 2 -->
+<div class="scroll-snap-align flex-shrink-0 w-[85vw] md:w-[600px]">
+<div class="bg-[#081512] rounded-xl overflow-hidden border border-outline-variant/20 shadow-2xl">
+<div class="bg-primary-container px-6 py-3 flex items-center justify-between border-b border-outline-variant/10">
+<div class="flex gap-2">
+<div class="w-3 h-3 rounded-full bg-error"></div>
+<div class="w-3 h-3 rounded-full bg-secondary"></div>
+<div class="w-3 h-3 rounded-full bg-tertiary-fixed-dim"></div>
+</div>
+<span class="font-code-sm text-code-sm text-on-primary-container">styles.css</span>
+</div>
+<div class="p-8 font-code-sm text-code-sm leading-relaxed">
+<div class="flex gap-4">
+<span class="text-outline/50 select-none">1</span>
+<code class="text-secondary">.cinematic-text {</code>
+</div>
+<div class="flex gap-4">
+<span class="text-outline/50 select-none">2</span>
+<code class="pl-4 text-tertiary-fixed-dim">color: <span class="text-on-primary">#D4AF37;</span></code>
+</div>
+<div class="flex gap-4">
+<span class="text-outline/50 select-none">3</span>
+<code class="pl-4 text-tertiary-fixed-dim">font-family: <span class="text-on-primary">'Playfair';</span></code>
+</div>
+<div class="flex gap-4">
+<span class="text-outline/50 select-none">4</span>
+<code class="text-secondary">}</code>
+</div>
+<div class="mt-8 pt-8 border-t border-outline-variant/10">
+<p class="text-secondary uppercase text-[10px] tracking-widest mb-4">Preview</p>
+<div class="bg-surface-bright p-10 rounded-lg text-primary flex items-center justify-center">
+<span class="font-headline-lg text-secondary italic">Cinematic Style</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Slide 3 -->
+<div class="scroll-snap-align flex-shrink-0 w-[85vw] md:w-[600px]">
+<div class="bg-[#081512] rounded-xl overflow-hidden border border-outline-variant/20 shadow-2xl">
+<div class="bg-primary-container px-6 py-3 flex items-center justify-between border-b border-outline-variant/10">
+<div class="flex gap-2">
+<div class="w-3 h-3 rounded-full bg-error"></div>
+<div class="w-3 h-3 rounded-full bg-secondary"></div>
+<div class="w-3 h-3 rounded-full bg-tertiary-fixed-dim"></div>
+</div>
+<span class="font-code-sm text-code-sm text-on-primary-container">layout.css</span>
+</div>
+<div class="p-8 font-code-sm text-code-sm leading-relaxed">
+<div class="flex gap-4">
+<span class="text-outline/50 select-none">1</span>
+<code class="text-secondary">.container {</code>
+</div>
+<div class="flex gap-4">
+<span class="text-outline/50 select-none">2</span>
+<code class="pl-4 text-tertiary-fixed-dim">display: <span class="text-on-primary">flex;</span></code>
+</div>
+<div class="flex gap-4">
+<span class="text-outline/50 select-none">3</span>
+<code class="pl-4 text-tertiary-fixed-dim">justify-content: <span class="text-on-primary">between;</span></code>
+</div>
+<div class="flex gap-4">
+<span class="text-outline/50 select-none">4</span>
+<code class="text-secondary">}</code>
+</div>
+<div class="mt-8 pt-8 border-t border-outline-variant/10">
+<p class="text-secondary uppercase text-[10px] tracking-widest mb-4">Preview</p>
+<div class="bg-surface-bright p-6 rounded-lg text-primary flex justify-between">
+<div class="w-12 h-12 bg-primary rounded"></div>
+<div class="w-12 h-12 bg-secondary rounded"></div>
+<div class="w-12 h-12 bg-primary-container rounded"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+<!-- Skills Section -->
+<section class="py-section-gap px-6 md:px-margin-edge">
+<div class="max-w-container-max mx-auto cinematic-reveal">
+<div class="grid md:grid-cols-2 gap-section-gap">
+<div>
+<h3 class="font-label-caps text-label-caps text-secondary mb-gutter uppercase tracking-[0.3em]">Technical Skills</h3>
+<div class="space-y-10">
+<div>
+<div class="flex justify-between items-end mb-2">
+<span class="font-headline-lg text-[24px] text-primary">HTML / CSS</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">85%</span>
+</div>
+<div class="h-[2px] w-full bg-outline-variant">
+<div class="h-full bg-primary w-[85%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-end mb-2">
+<span class="font-headline-lg text-[24px] text-primary">JavaScript</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">60%</span>
+</div>
+<div class="h-[2px] w-full bg-outline-variant">
+<div class="h-full bg-primary w-[60%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-end mb-2">
+<span class="font-headline-lg text-[24px] text-primary">Tailwind CSS</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">75%</span>
+</div>
+<div class="h-[2px] w-full bg-outline-variant">
+<div class="h-full bg-primary w-[75%]"></div>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h3 class="font-label-caps text-label-caps text-secondary mb-gutter uppercase tracking-[0.3em]">Acting Badges</h3>
+<div class="flex flex-wrap gap-4">
+<div class="p-8 border border-outline-variant flex flex-col items-center text-center group hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[48px] text-primary mb-4" style="font-variation-settings: 'FILL' 1;">movie</span>
+<h4 class="font-headline-lg text-[20px] text-primary">HOLLYWOOD LEAD</h4>
+<p class="font-body-md text-sm text-on-surface-variant mt-2">2x Feature Films</p>
+</div>
+<div class="p-8 border border-outline-variant flex flex-col items-center text-center group hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[48px] text-primary mb-4" style="font-variation-settings: 'FILL' 1;">stars</span>
+<h4 class="font-headline-lg text-[20px] text-primary">BEST NEWCOMER</h4>
+<p class="font-body-md text-sm text-on-surface-variant mt-2">Asian Film Festival</p>
+</div>
+<div class="p-8 border border-outline-variant flex flex-col items-center text-center group hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[48px] text-primary mb-4" style="font-variation-settings: 'FILL' 1;">theater_comedy</span>
+<h4 class="font-headline-lg text-[20px] text-primary">METHOD ACTING</h4>
+<p class="font-body-md text-sm text-on-surface-variant mt-2">Certified Practitioner</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap px-6 md:px-margin-edge bg-surface-container" id="contact">
+<div class="max-w-container-max mx-auto text-center cinematic-reveal">
+<h2 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-primary uppercase mb-gutter">Have an idea?</h2>
+<a class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-secondary underline hover:text-primary transition-colors inline-block mb-section-gap" href="mailto:hello@mariapramesti.com">TELL ME ABOUT IT</a>
+<div class="flex flex-col md:flex-row justify-between items-center gap-gutter pt-gutter border-t border-outline-variant">
+<p class="font-code-sm text-code-sm text-on-surface-variant">© 2024 MARIA PRAMESTI BULAN PAMUNGKAS</p>
+<div class="flex gap-gutter">
+<a class="font-label-caps text-label-caps text-primary hover:text-secondary transition-colors" href="#">IMDB</a>
+<a class="font-label-caps text-label-caps text-primary hover:text-secondary transition-colors" href="#">GITHUB</a>
+<a class="font-label-caps text-label-caps text-primary hover:text-secondary transition-colors" href="#">LINKEDIN</a>
+<a class="font-label-caps text-label-caps text-primary hover:text-secondary transition-colors" href="#">INSTAGRAM</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 md:hidden bg-surface-container rounded-t-xl shadow-lg border-t border-outline-variant/30">
+<a class="flex flex-col items-center justify-center text-secondary font-bold font-label-caps text-label-caps" href="#home">
+<span class="material-symbols-outlined">movie</span>
+<span class="">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant font-label-caps text-label-caps" href="#work">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="">Work</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant font-label-caps text-label-caps" href="#code">
+<span class="material-symbols-outlined">terminal</span>
+<span class="">Code</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant font-label-caps text-label-caps" href="#contact">
+<span class="material-symbols-outlined">mail</span>
+<span class="">Contact</span>
+</a>
+</nav>
+<script>
+        // Simple Intersection Observer for scroll reveals
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('cinematic-reveal');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section > div').forEach(el => observer.observe(el));
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+
+</body></html>
